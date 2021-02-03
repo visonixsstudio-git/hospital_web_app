@@ -20,9 +20,7 @@ export default function ({ $axios, redirect, store }, inject) {
 
   api.onRequest(config => {
     var token = store.getters.accessToken;
-    if (config.url != 'auth/signin') {
-      api.setHeader("Authorization", "Bearer  " + token);
-    }
+    api.setHeader("Authorization", "Bearer  " + token);
     api.setHeader("Access-Control-Allow-Headers", "x-access-token, Origin, Content-Type, Accept");
     api.setHeader("Access-Control-Allow-Origin", "*");
 
@@ -33,7 +31,7 @@ export default function ({ $axios, redirect, store }, inject) {
     return Promise.resolve(false);
   })
   api.onResponse(response => {
-    Vue.toasted.show('Success ', { icon: 'check-circle', type: 'success' });
+    // Vue.toasted.show('Success ', { icon: 'check-circle', type: 'success' });
   });
   api.onResponseError((error) => {
     Vue.toasted.show('Failed !!!', { icon: 'close-circle', type: 'error' });
