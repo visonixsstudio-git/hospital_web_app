@@ -47,7 +47,7 @@
           dense
           class="default"
           :headers="headers"
-          :items="transaction.transactions"
+          :items="transaction.transactions.filter(t => t.medicineName === null)"
           mobile-breakpoint="100"
         >
         </v-data-table>
