@@ -27,6 +27,7 @@
             >
               {{ username }}
             </v-list-item-title>
+            <v-list-item-subtitle>{{ email }}</v-list-item-subtitle>
           </v-list-item-content>
         </v-list-item>
 
@@ -473,11 +474,14 @@ export default {
   },
 
   computed: {
+    userinfo() {
+      return this.$store.getters.userInfos;
+    },
     username() {
-      return window.localStorage.getItem("ospic.username");
+      return this.userinfo.username;
     },
     email() {
-      return window.localStorage.getItem("ospic.email");
+      return this.userinfo.email;
     },
     domain() {
       return window.location.hostname === "app.ospicx.com";
