@@ -70,7 +70,7 @@ export default {
   }),
   methods: {
     viewconsultation: function(item) {
-      this.$router.push("finance/bill/" + item.id);
+      this.$router.push("finance/bills/" + item.id);
     }
   },
 
