@@ -6,7 +6,7 @@
     <center id="top">
       <div class="logo"></div>
       <div class="info"> 
-        <h2>Ospic Memorial Hospital</h2>
+        <h2>glowhub-1028 Memorial Hospital</h2>
       </div><!--End Info-->
     </center><!--End InvoiceTop-->
     

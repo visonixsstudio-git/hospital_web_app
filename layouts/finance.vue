@@ -41,7 +41,7 @@ export default {
       value: 0,
 
       titles: {
-        title: "Ospic"
+        title: "glowhub-1028"
       },
 
       items: [

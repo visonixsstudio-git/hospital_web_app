@@ -1,8 +1,8 @@
 const type = "website";
-const url = "https://app.ospic.app";
-const title = "Ospic application";
+const url = "https://app.glowhub-1028.app";
+const title = "glowhub-1028 application";
 const description = "Opsic Hospital Management System application";
-const mainImage = "https://docs.ospic.app/preview.png";
+const mainImage = "https://docs.glowhub-1028.app/preview.png";
 
 
 export default (meta) => {

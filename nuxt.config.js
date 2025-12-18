@@ -1,5 +1,5 @@
 
-const routerBase = process.env.DEPLOY_ENV === 'prod' ? '/webapp/' : '/';
+const routerBase = process.env.DEPLOY_ENV === 'prod' ? '/hospital_web_app/' : '/';
 import metajs from './plugins/meta';
 const meta = metajs();
 export default {
@@ -20,14 +20,14 @@ export default {
   },
 
   env: {
-    baseUrl: 'https://api.ospic.app/api/',
+    baseUrl: 'https://api.glowhub-1028.app/api/',
     localUrl: 'http://localhost:8080/api/'
   },
 
   // Global page headers (https://go.nuxtjs.dev/config-head)
   head: {
-    titleTemplate: 'Ospic',
-    title: 'Ospic-HMS',
+    titleTemplate: 'glowhub-1028',
+    title: 'glowhub-1028-HMS',
     meta: [
       ...meta,
       { charset: 'utf-8' },
@@ -42,9 +42,9 @@ export default {
       { name: "google-site-verification", content: "MzkebCr5qPO9ZK3NNdvmWzeeAeMOUx54BMw-J24uSWE" },
 
       //Twitter meta-data
-      { hid: "twitter:site", name: "twitter:site", content: "ospicapp" },
+      { hid: "twitter:site", name: "twitter:site", content: "glowhub-1028app" },
       { hid: "twitter:card", name: "twitter:card", content: "summary_large_image" },
-      { hid: "twitter:image:alt", name: "twitter:image:alt", content: "Ospic application" },
+      { hid: "twitter:image:alt", name: "twitter:image:alt", content: "glowhub-1028 application" },
 
     ],
     link: [
@@ -122,8 +122,8 @@ export default {
   },
   pwa: {
     manifest: {
-      name: 'Ospic Hospital Management System',
-      short_name: 'Ospic Hms',
+      name: 'glowhub-1028 Hospital Management System',
+      short_name: 'glowhub-1028 Hms',
       color_theme: "#2F4454",
       background_color: "#2F4454",
       lang: 'en',
@@ -131,19 +131,19 @@ export default {
     },
     meta: {
       /* meta options */
-      name: "Ospic Hospital Management System",
-      author: "Ospic",
+      name: "glowhub-1028 Hospital Management System",
+      author: "glowhub-1028",
       description: "Hospital Management System",
       lang: "en",
       ogType: "website",
-      ogSiteName: "Ospic Hms",
-      ogTitle: "Ospic Hospital Management system",
+      ogSiteName: "glowhub-1028 Hms",
+      ogTitle: "glowhub-1028 Hospital Management system",
       ogDescription: "Hospital Management System",
-      ogHost: "https://app.ospic.app/",
-      ogImage: "https://docs.ospic.app/preview.png",
+      ogHost: "https://app.glowhub-1028.app/",
+      ogImage: "https://docs.glowhub-1028.app/preview.png",
       ogUrl: "",
-      twitterCard: "Ospic",
-      twitterSite: "ospicapp",
+      twitterCard: "glowhub-1028",
+      twitterSite: "glowhub-1028app",
 
 
     },
@@ -154,7 +154,7 @@ export default {
 
   /**Sitemap file */
   sitemap: {
-    hostname: 'https://app.ospic.app',
+    hostname: 'https://app.glowhub-1028.app',
     gzip: false,
     defaults: {
       changefreq: 'daily',

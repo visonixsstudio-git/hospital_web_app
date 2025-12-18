@@ -5,13 +5,13 @@
         <v-flex xs6 class="d-flex align-center justify-end flex-column">
           <div class="font-weight-black">
             Made by
-            <a href="https://github.com/ospic" target="_blank">Ospic </a>
+            <a href="https://github.com/glowhub-1028" target="_blank">glowhub-1028 </a>
             as an Hospital management system
             <a
               style="color: blue; text-decoration: underline"
-              href="https://app.ospicx.com/"
+              href="https://app.glowhub-1028x.com/"
               target="_blank"
-              >Ospic HMS</a
+              >glowhub-1028 HMS</a
             >
             Copyright &copy; {{ new Date().getFullYear() }} The Apache Software
             Foundation, Licensed under the
@@ -24,7 +24,7 @@
             >. Documentation can be found
             <a
               style="color: blue; text-decoration: underline"
-              href="https://docs.ospicx.com/welcome"
+              href="https://docs.glowhub-1028x.com/welcome"
               target="_blank"
               >here</a
             >
@@ -32,7 +32,7 @@
 
             <a
               style="color: blue; text-decoration: underline"
-              href="https://github.com/ospic/webapp"
+              href="https://github.com/glowhub-1028/hospital_web_app"
               target="_blank"
               >here</a
             >

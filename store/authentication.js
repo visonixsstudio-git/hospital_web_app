@@ -123,7 +123,7 @@ const actions = {
 
   _clear_local_storage_and_sign_out({ commit }) {
     window.localStorage.clear();
-    localStorage.removeItem('ospic.*');
+    localStorage.removeItem('glowhub-1028.*');
     sessionStorage.clear();
     this.$router.push('/signin');
   },

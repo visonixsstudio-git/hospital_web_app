@@ -19,7 +19,7 @@ export default {
       socials: [
         {
           icon: "mdi-twitter",
-          link: "https://twitter.com/ospicapp?ref_src=twsrc%5Etfw",
+          link: "https://twitter.com/glowhub-1028app?ref_src=twsrc%5Etfw",
         },
         {
           icon: "mdi-facebook",

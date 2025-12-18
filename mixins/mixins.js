@@ -380,7 +380,7 @@ Vue.mixin({
       return this.userinfo.email;
     },
     domain() {
-      return window.location.hostname === "app.ospicx.com" || "localhost";
+      return window.location.hostname === "app.glowhub-1028x.com" || "localhost";
     },
     isfinance() {
       return this.$root.context.from.name.startsWith(prefix)

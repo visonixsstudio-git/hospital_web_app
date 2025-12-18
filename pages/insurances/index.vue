@@ -118,7 +118,7 @@
                             <v-text-field
                               v-model="editedItem.emailAddress"
                               label="Email address"
-                              placeholder="e.g example@ospicx.com"
+                              placeholder="e.g example@glowhub-1028x.com"
                             ></v-text-field>
                           </v-col>
                         </v-row>

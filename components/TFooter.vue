@@ -42,14 +42,14 @@
                   </h4></v-list-item-title
                 >
                 <v-list-item-subtitle class="mt-4">
-                  <p>Office : ospicinfo@gmail.com</p>
+                  <p>Office : glowhub-1028info@gmail.com</p>
                   <p>
                     Site :
                     <a
                       target="_blank"
                       class="link"
-                      href="https://app.ospicx.com/"
-                      >app.ospicx.com</a
+                      href="https://app.glowhub-1028x.com/"
+                      >app.glowhub-1028x.com</a
                     >
                   </p>
                 </v-list-item-subtitle>
@@ -98,8 +98,8 @@
           <v-col cols="12" md="2">
             <p>
               All Rights Reserved by
-              <a target="_blank" class="link" href="https://app.ospicx.com/"
-                >app.ospicx.com</a
+              <a target="_blank" class="link" href="https://app.glowhub-1028x.com/"
+                >app.glowhub-1028x.com</a
               >
             </p>
           </v-col>
@@ -107,7 +107,7 @@
           <v-col cols="12" md="6"> </v-col>
           <v-col cols="12" md="4">
             <p>
-              <a target="_blank" class="link" href="http://docs.ospicx.com/"
+              <a target="_blank" class="link" href="http://docs.glowhub-1028x.com/"
                 >Documentation
               </a>
               <a target="_blank" class="link mx-2" href="/#">Terms of Use </a>
@@ -131,7 +131,7 @@ export default {
       socials: [
         {
           icon: "mdi-twitter",
-          link: "https://twitter.com/ospicapp?ref_src=twsrc%5Etfw",
+          link: "https://twitter.com/glowhub-1028app?ref_src=twsrc%5Etfw",
         },
         { icon: "mdi-linkedin", link: null },
         { icon: "mdi-facebook", link: null },

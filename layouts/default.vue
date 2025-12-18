@@ -228,15 +228,15 @@
         <v-alert v-if="!domain" dense color="green lighten-1" type="info">
           This application is no longer supported in this domain. It has being
           moved to
-          <a style="color: blue" href="https://app.ospicx.com"
-            >app.ospicx.com</a
+          <a style="color: blue" href="https://app.glowhub-1028x.com"
+            >app.glowhub-1028x.com</a
           >
         </v-alert>
         <nuxt />
       </v-container>
     </v-main>
     <v-footer class="primary" fixed padless app>
-      <v-btn color="whitish" text to="/about" x-small> Made by Ospic </v-btn>
+      <v-btn color="whitish" text to="/about" x-small> Made by glowhub-1028 </v-btn>
     </v-footer>
   </v-app>
 </template>
@@ -269,7 +269,7 @@ export default {
       image: 0,
 
       titles: {
-        title: "Ospic",
+        title: "glowhub-1028",
       },
       settings: [
         {

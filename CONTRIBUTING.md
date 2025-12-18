@@ -3,22 +3,22 @@
 - View the [README](../README.md)
 - Learn how to [format pull requests](#submitting-a-pull-request).
 - Read how to [rebase/merge upstream branches](#configuring-remotes).
-- [Find an issue to work on](https://github.com/ospic/webapp/issues) and start smashing!
+- [Find an issue to work on](https://github.com/glowhub-1028/hospital_web_app/issues) and start smashing!
 - Learn more at our [getting started guide]().
 
-# Contributing Guidelines [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/ospic/webapp/issues)
+# Contributing Guidelines [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/glowhub-1028/hospital_web_app/issues)
 
 When contributing to this repository, please first discuss the change you wish to make via an issue.
 
 ## Submitting a Pull Request
 
-### Best Practices to send Pull Requests:
+### Best Practices to send Pull Requests
 
-- Fork the [project](https://github.com/ospic/webapp) on GitHub
+- Fork the [project](https://github.com/glowhub-1028/hospital_web_app) on GitHub
 - Clone the project locally into your system.
 
 ```
-git clone https://github.com/{{Your-username}}/webapp.git
+git clone https://github.com/{{Your-username}}/hospital_web_app.git
 ```
 
 - Make sure you are in the `master` branch.
@@ -80,16 +80,16 @@ When a repository is cloned, it has a default remote called `origin` that points
 1. Set the `upstream`.
 
 ```
-git remote add upstream https://github.com/ospic/webapp.git
+git remote add upstream https://github.com/glowhub-1028/hospital_web_app.git
 ```
 
 2. Use `git remote -v` to check the status. The output must be something like this:
 
 ```
-  > origin    https://github.com/your-username/webapp.git (fetch)
-  > origin    https://github.com/your-username/webapp.git (push)
-  > upstream  https://github.com/ospic/webapp.git (fetch)
-  > upstream  https://github.com/ospic/webapp.git (push)
+  > origin    https://github.com/your-username/hospital_web_app.git (fetch)
+  > origin    https://github.com/your-username/hospital_web_app.git (push)
+  > upstream  https://github.com/glowhub-1028/hospital_web_app.git (fetch)
+  > upstream  https://github.com/glowhub-1028/hospital_web_app.git (push)
 ```
 
 3. To update your local copy with remote changes, run the following: (This will give you an exact copy of the current remote. You should not have any local changes on your master branch, if you do, use rebase instead.)

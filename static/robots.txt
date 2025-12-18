@@ -1,3 +1,3 @@
 User-Agent: *
 Disallow:
-Sitemap: http://app.ospicx.com/sitemap.xml
+Sitemap: http://app.glowhub-1028x.com/sitemap.xml
